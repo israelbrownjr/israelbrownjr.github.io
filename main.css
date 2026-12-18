@@ -1,32 +1,69 @@
+@font-face {
+	font-family: "Cal Sans";
+	src: url(/fonts/CalSansVF.woff2) format("woff2");
+}
+
 html {
 	background-color: rgb(17,24,39);
-	font-family: sans-serif
+	font-family: "Cal Sans"
 }
 * {
 	box-sizing: border-box;
 	margin: 0px;
 	padding: 0px;
 }
-/* Header Background and Navigation */
-header {
-	background-image: url(/Images/Valley_of_Aosta\,_Snowstorm\,_Avalanche\,_and_Thunderstorm-JMW_Turner.JPG);
-	background-position: center;
-	border-bottom: gray 0.2rem solid;
-	width: 100vw;
-	height: 2.5rem;
+
+body {
+	color: rgb(195, 201, 211)
 }
 
-nav ul {
+main {
+	margin: 16px;
+	font-size: 1.2rem
+}
+
+p {
+	padding: 1em;
+	text-indent: 2em
+}
+/* Header Background and Navigation */
+header {
+	position: sticky;
+	top: 0;
+	display: flex;
+	align-items: flex-end;
+	background-image: url(/Images/Valley_of_Aosta\,_Snowstorm\,_Avalanche\,_and_Thunderstorm-JMW_Turner.JPG);
+	background-position: center;
+	width: 100vw;
+	height: 3rem;
+}
+
+.menu-nav ul {
 	font-size: 1.2rem;
 	list-style-type: none;
 	display: flex;
 	justify-content: right;
 	gap: 1.2rem;
+	background-color: rgb(17,24,39);
+	border-top-right-radius: 1rem;
 }
 
-nav a {
+.menu-nav li {
+	margin: 0.5rem 1rem;
+}
+
+.menu-nav a {
 	text-decoration: none;
 	font-weight: inherit;
 	color: inherit;
 }
+
+/* centering icon */
+.container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 3rem  0px
+}
+
 
