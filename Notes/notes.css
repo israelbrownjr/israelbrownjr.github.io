@@ -1,0 +1,23 @@
+.course-title {
+	width: 60%;
+	border-style: solid;
+	padding: 5px
+}
+
+.qtr {
+	font-style: italic;
+	font-size: 1rem
+}
+.part {
+	font-size:0.7em
+}
+section ul {
+	list-style-type: none;
+	margin: 1.5rem 0 2rem 1.5rem ;
+	font-size: 1.2rem;
+}
+
+
+li {
+	margin: 0.5rem
+}
